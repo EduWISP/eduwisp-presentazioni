@@ -2,17 +2,14 @@
 const { C, VERSIONI, RP, DEMO } = require("../comune");
 module.exports = { file: "EduWISP-docenti", titolo: "EduWISP per docenti e dirigenza", crea(p) {
   p.copertina("EduWISP per docenti e dirigenza", "Classi, tablet, segnalazioni e SOS\n" + VERSIONI);
-  let s = p.pagina("Docente: solo le proprie classi");
-  p.web(s, "web-docente", 0.55, 1.5, 5.95, "Le classi dei propri incarichi");
-  p.web(s, "web-classe", 6.85, 1.5, 5.95, "App consentite e sblocco per la lezione");
-  p.nota(s, "Lo sblocco di un'app vale solo per i tablet di quella classe, per il tempo scelto, e si richiude da solo.", 5.85);
-  s = p.pagina("Dirigente: tutto l'istituto");
-  p.web(s, "web-preside", 0.55, 1.5, 5.95, "Classi, studenti, dispositivi");
-  p.web(s, "web-richieste", 6.85, 1.5, 5.95, "Richieste di app, con pareri delle famiglie");
-  s = p.pagina("Nuova interfaccia ad albero");
+  let s = p.pagina("La scuola ad albero");
   p.web(s, "albero-istituto", 0.55, 1.45, 5.95, "Istituto: plessi e classi a sinistra, riepilogo al centro", 800 / 1280);
-  p.web(s, "albero-classe", 6.85, 1.45, 5.95, "Classe: studenti, dispositivi e app in schede", 800 / 1280);
-  p.nota(s, "Indirizzo /scuola/, accanto al portale classico. Il docente vede solo le sue classi; in basso le ultime attività registrate.", 6.0);
+  p.web(s, "albero-classe", 6.85, 1.45, 5.95, "Classe: studenti, dispositivi e app; sblocco per la lezione", 800 / 1280);
+  p.nota(s, "È la pagina principale dopo l'accesso. Il dirigente vede tutto l'istituto, il docente solo le sue classi; in basso le ultime attività registrate.", 6.0);
+  s = p.pagina("Richieste di app e ricerca");
+  p.web(s, "albero-scuola-richiesta", 0.55, 1.45, 5.95, "Richiesta: pareri della famiglia e decisione motivata", 800 / 1280);
+  p.web(s, "albero-scuola-cerca", 6.85, 1.45, 5.95, "Ricerca di studenti, classi e dispositivi", 800 / 1280);
+  p.nota(s, "La ricerca mostra solo quello che si può già vedere. Lo sblocco di un'app vale solo per quella classe e si richiude da solo.", 6.0);
   s = p.pagina("Plessi: planimetrie e SOS");
   p.web(s, "albero-planimetria", 0.55, 1.45, 7.2, "Planimetria del plesso con il nome delle zone", 800 / 1280);
   p.punti(s, [

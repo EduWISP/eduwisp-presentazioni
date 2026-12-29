@@ -1,5 +1,9 @@
 # Modifiche / Changes
 
+## v1.0.7
+
+- Piattaforma 1.0.22: le schermate del vecchio portale sono sostituite da quelle della scuola ad albero; nuove slide su richieste e ricerca (docenti) e sul portale della scuola per le famiglie. / *Platform 1.0.22: tree interface screenshots replace the old portal; new slides for teachers and families.*
+
 ## v1.0.6
 
 - Reparto IT: slide sulla console dei server (passo 1, sola lettura). / *IT: server console slide.*

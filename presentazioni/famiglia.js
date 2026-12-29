@@ -3,9 +3,13 @@ const { C, VERSIONI, RT, RP, DEMO } = require("../comune");
 module.exports = { file: "EduWISP-famiglie", titolo: "EduWISP per le famiglie", crea(p) {
   p.copertina("EduWISP per le famiglie", "Il tablet della scuola e il controllo familiare\n" + VERSIONI);
   let s = p.pagina("Il genitore e la scuola");
-  p.web(s, "web-famiglia", 0.55, 1.5, 6.3, "Portale web · solo i propri figli");
+  p.web(s, "albero-famiglia-figli", 0.55, 1.5, 6.3, "Portale della scuola · solo i propri figli", 800 / 1280);
   ["gen-s1", "gen-s2", "gen-s4"].forEach((im, i) => p.telefono(s, im, 7.25 + i * 1.9, 1.5, 3.3, RP, ["I miei figli", "Tablet e app", "Parere su una richiesta"][i]));
   p.nota(s, "Il genitore vede il tablet della scuola affidato al figlio e dà il suo parere sulle app che il figlio chiede.", 6.25);
+  s = p.pagina("Portale della scuola: richieste e segnalazioni");
+  p.web(s, "albero-famiglia-richiesta", 0.55, 1.45, 5.95, "Parere favorevole su un'app chiesta dal figlio", 800 / 1280);
+  p.web(s, "albero-famiglia-segnalazioni", 6.85, 1.45, 5.95, "Segnalare alla scuola: bullismo o un docente", 800 / 1280);
+  p.nota(s, "La segnalazione non è anonima e arriva alle persone indicate. La famiglia non vede nulla della scuola oltre ai propri figli.", 6.0);
   s = p.pagina("Alla consegna del tablet");
   p.punti(s, [
     "Si firma il modulo di consegna: regole d'uso e informativa (non è un consenso, è una presa visione)",
