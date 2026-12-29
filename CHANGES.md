@@ -1,5 +1,9 @@
 # Modifiche / Changes
 
+## v1.0.10
+
+- Reparto IT: slide «Console: ripristinare da un backup». / *IT deck: restore from a backup.*
+
 ## v1.0.9
 
 - Reparto IT: slide «Console: reinstallare un server» e scheda Azioni aggiornata. / *IT deck: console reinstall slide.*

@@ -29,6 +29,11 @@ module.exports = { file: "EduWISP-reparto-IT", titolo: "EduWISP per il reparto I
   p.web(s, "console-azioni", 0.55, 1.45, 5.95, "Scheda Azioni: esito, ora e autore", 760 / 1280);
   p.web(s, "console-conferma", 6.85, 1.45, 5.95, "Ogni azione chiede conferma", 760 / 1280);
   p.nota(s, "Aggiorna i pacchetti, backup adesso, ricarica il certificato. Una chiave per ogni azione, legata sul server a quella sola: nessuna cancella dati, il backup si può solo aggiornare.", 5.6);
+  s = p.pagina("Console: ripristinare da un backup");
+  p.web(s, "console-ripristina", 0.55, 1.45, 5.95, "Il backup si sceglie dall'elenco del server", 760 / 1280);
+  p.web(s, "console-ripristino-fatto", 6.85, 1.45, 5.95, "Esito nella scheda Azioni", 760 / 1280);
+  p.nota(s, "Prima il server salva lo stato attuale; se qualcosa va storto ci torna da solo. Database, chiavi dell'istanza e file caricati. 10 minuti annullabili, email e voce nei log di sicurezza.", 5.6);
+
   s = p.pagina("Console: reinstallare un server");
   p.web(s, "console-reinstalla", 0.55, 1.45, 5.95, "Nome scritto a mano, nuovo codice, password della chiave", 760 / 1280);
   p.web(s, "console-reinstalla-attesa", 6.85, 1.45, 5.95, "Parte dopo 10 minuti: si può annullare", 760 / 1280);
