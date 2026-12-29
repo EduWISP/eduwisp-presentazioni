@@ -1,5 +1,9 @@
 # Modifiche / Changes
 
+## v1.0.4
+
+- Piattaforma 1.0.19; docenti: slide sulla nuova interfaccia ad albero della scuola. / *Teachers: school tree interface slide.*
+
 ## v1.0.3
 
 - Piattaforma 1.0.17; famiglie: slide sulle schede App e Siti del pannello web. / *Families: web panel Apps and Sites slide.*

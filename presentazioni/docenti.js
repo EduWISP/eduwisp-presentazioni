@@ -9,6 +9,10 @@ module.exports = { file: "EduWISP-docenti", titolo: "EduWISP per docenti e dirig
   s = p.pagina("Dirigente: tutto l'istituto");
   p.web(s, "web-preside", 0.55, 1.5, 5.95, "Classi, studenti, dispositivi");
   p.web(s, "web-richieste", 6.85, 1.5, 5.95, "Richieste di app, con pareri delle famiglie");
+  s = p.pagina("Nuova interfaccia ad albero");
+  p.web(s, "albero-istituto", 0.55, 1.45, 5.95, "Istituto: plessi e classi a sinistra, riepilogo al centro", 800 / 1280);
+  p.web(s, "albero-classe", 6.85, 1.45, 5.95, "Classe: studenti, dispositivi e app in schede", 800 / 1280);
+  p.nota(s, "Indirizzo /scuola/, accanto al portale classico. Il docente vede solo le sue classi; in basso le ultime attività registrate.", 6.0);
   s = p.pagina("App Scuola");
   p.fila(s, ["scuola-1", "scuola-2", "scuola-3", "scuola-4", "scuola-5"], RP, 4.4, 1.45, ["Istituto", "Richieste di app", "Coordinamento", "Una richiesta", "Una classe"]);
   s = p.pagina("Segnalazioni ricevute");
