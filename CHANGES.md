@@ -1,5 +1,9 @@
 # Modifiche / Changes
 
+## v1.0.3
+
+- Piattaforma 1.0.17; famiglie: slide sulle schede App e Siti del pannello web. / *Families: web panel Apps and Sites slide.*
+
 ## v1.0.2
 
 - Piattaforma 1.0.16: ogni azione del personale firmata dal telefono. / *Platform 1.0.16: phone-signed actions.*

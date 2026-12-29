@@ -21,7 +21,12 @@ module.exports = { file: "EduWISP-famiglie", titolo: "EduWISP per le famiglie", 
   s = p.pagina("Pannello web del genitore");
   p.web(s, "pan-riepilogo", 0.55, 1.45, 5.95, "Riepilogo, pausa immediata, avvisi", 800 / 1280);
   p.web(s, "pan-richieste", 6.85, 1.45, 5.95, "Richieste di tempo: concedi o rifiuta", 800 / 1280);
-  p.nota(s, "Verifica in due passaggi obbligatoria. Le regole principali si cambiano anche dal web. Ogni lettura della posizione resta registrata.", 6.0);
+  p.nota(s, "Verifica in due passaggi obbligatoria. Dal web si cambiano tutte le regole: tempo, notte, app e siti. Ogni lettura della posizione resta registrata.", 6.0);
+
+  s = p.pagina("Pannello web: app e siti");
+  p.web(s, "pan-app", 0.55, 1.45, 5.95, "App: blocco e minuti al giorno, per dispositivo", 800 / 1280);
+  p.web(s, "pan-siti", 6.85, 1.45, 5.95, "Siti: categorie per età, siti consentiti e bloccati", 800 / 1280);
+  p.nota(s, "Stessi controlli dell'app Genitore. Da maggiorenne il filtro dei siti lo decide il ragazzo.", 6.0);
   s = p.pagina("Quando il figlio chiede aiuto");
   p.schede(s, [
     ["Pericolo", C.arancio, "Chiama il 112 e avvisa i genitori, con la posizione solo se il figlio la sceglie."],
