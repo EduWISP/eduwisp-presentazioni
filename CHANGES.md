@@ -1,6 +1,6 @@
 # Modifiche / Changes
 
-## Non rilasciato / Unreleased
+## v1.0.11 — 2026-12-29
 
 - La console diventa la «Dashboard dei server» in testi e immagini. / *The console becomes the “Server dashboard”.*
 
