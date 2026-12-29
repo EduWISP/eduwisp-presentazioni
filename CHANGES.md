@@ -1,5 +1,9 @@
 # Modifiche / Changes
 
+## v1.0.1
+
+- Piattaforma 1.0.15: registro degli accessi a catena. / *Platform 1.0.15: hash-chained audit log.*
+
 ## v1.0.0
 
 - Cinque presentazioni: progetto, reparto IT, docenti, famiglie, studenti (piattaforma 1.0.14). / *Five decks: project, IT, teachers, families, students.*
