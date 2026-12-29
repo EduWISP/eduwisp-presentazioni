@@ -1,5 +1,9 @@
 # Modifiche / Changes
 
+## v1.0.6
+
+- Reparto IT: slide sulla console dei server (passo 1, sola lettura). / *IT: server console slide.*
+
 ## v1.0.5
 
 - Piattaforma 1.0.21; docenti: slide su planimetrie, richieste di app e SOS nella scuola ad albero. / *Teachers: floor plans, app requests and SOS in the tree.*
