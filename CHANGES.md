@@ -1,5 +1,9 @@
 # Modifiche / Changes
 
+## v1.0.9
+
+- Reparto IT: slide «Console: reinstallare un server» e scheda Azioni aggiornata. / *IT deck: console reinstall slide.*
+
 ## v1.0.8
 
 - Reparto IT: slide «Console: azioni con conferma» (aggiorna, backup adesso, ricarica il certificato) e schermata di tutti i server aggiornata. / *IT deck: console actions slide.*

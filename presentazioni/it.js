@@ -29,6 +29,10 @@ module.exports = { file: "EduWISP-reparto-IT", titolo: "EduWISP per il reparto I
   p.web(s, "console-azioni", 0.55, 1.45, 5.95, "Scheda Azioni: esito, ora e autore", 760 / 1280);
   p.web(s, "console-conferma", 6.85, 1.45, 5.95, "Ogni azione chiede conferma", 760 / 1280);
   p.nota(s, "Aggiorna i pacchetti, backup adesso, ricarica il certificato. Una chiave per ogni azione, legata sul server a quella sola: nessuna cancella dati, il backup si può solo aggiornare.", 5.6);
+  s = p.pagina("Console: reinstallare un server");
+  p.web(s, "console-reinstalla", 0.55, 1.45, 5.95, "Nome scritto a mano, nuovo codice, password della chiave", 760 / 1280);
+  p.web(s, "console-reinstalla-attesa", 6.85, 1.45, 5.95, "Parte dopo 10 minuti: si può annullare", 760 / 1280);
+  p.nota(s, "Mai il server di backup. ISO firmata, controllata dalla console e dal server; un solo avvio nell'installatore automatico. Email obbligatoria e voce nei log di sicurezza.", 5.6);
   s = p.pagina("Sicurezza");
   p.schede(s, [
     ["TLS sempre verificato", C.blu, "Anche nella rete locale: ogni collegamento controlla il certificato dell'altro capo."],
