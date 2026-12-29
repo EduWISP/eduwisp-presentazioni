@@ -1,5 +1,9 @@
 # Modifiche / Changes
 
+## v1.0.12 — 2026-12-29
+
+- Schermate nuove della dashboard dei server. / *New server dashboard screenshots.*
+
 ## v1.0.11 — 2026-12-29
 
 - La console diventa la «Dashboard dei server» in testi e immagini. / *The console becomes the “Server dashboard”.*
