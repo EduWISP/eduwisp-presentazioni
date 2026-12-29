@@ -1,5 +1,9 @@
 # Modifiche / Changes
 
+## v1.0.8
+
+- Reparto IT: slide «Console: azioni con conferma» (aggiorna, backup adesso, ricarica il certificato) e schermata di tutti i server aggiornata. / *IT deck: console actions slide.*
+
 ## v1.0.7
 
 - Piattaforma 1.0.22: le schermate del vecchio portale sono sostituite da quelle della scuola ad albero; nuove slide su richieste e ricerca (docenti) e sul portale della scuola per le famiglie. / *Platform 1.0.22: tree interface screenshots replace the old portal; new slides for teachers and families.*

@@ -24,7 +24,11 @@ module.exports = { file: "EduWISP-reparto-IT", titolo: "EduWISP per il reparto I
   s = p.pagina("Console dei server");
   p.web(s, "console-tutti", 0.55, 1.45, 5.95, "Tutti i server: cosa c'è da guardare", 760 / 1280);
   p.web(s, "console-server", 6.85, 1.45, 5.95, "Un server: Lynis, aggiornamenti, dischi, backup", 760 / 1280);
-  p.nota(s, "Solo rete di amministrazione, solo amministratore con verifica in due passaggi. Per ora sola lettura: la chiave della console sui server lancia un solo comando di stato.", 5.6);
+  p.nota(s, "Solo rete di amministrazione, solo amministratore con verifica in due passaggi. La chiave di stato sui server lancia un solo comando, in sola lettura.", 5.6);
+  s = p.pagina("Console: azioni con conferma");
+  p.web(s, "console-azioni", 0.55, 1.45, 5.95, "Scheda Azioni: esito, ora e autore", 760 / 1280);
+  p.web(s, "console-conferma", 6.85, 1.45, 5.95, "Ogni azione chiede conferma", 760 / 1280);
+  p.nota(s, "Aggiorna i pacchetti, backup adesso, ricarica il certificato. Una chiave per ogni azione, legata sul server a quella sola: nessuna cancella dati, il backup si può solo aggiornare.", 5.6);
   s = p.pagina("Sicurezza");
   p.schede(s, [
     ["TLS sempre verificato", C.blu, "Anche nella rete locale: ogni collegamento controlla il certificato dell'altro capo."],
