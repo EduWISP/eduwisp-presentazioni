@@ -37,7 +37,7 @@ module.exports = { file: "EduWISP-progetto", titolo: "EduWISP: il progetto", cre
   s = p.pagina("A che punto siamo");
   p.schede(s, [
     ["Fatto", C.verde, "Piattaforma, ISO di installazione, app Android, controllo familiare, segnalazioni, SOS, notifiche immediate, estrazione per le autorità, firma di ogni azione."],
-    ["In corso", C.oro, "Mappa dei dispositivi della scuola, interfaccia ad albero (famiglia e scuola fatte), console dei server (sola lettura fatta, azioni da fare)."],
+    ["In corso", C.oro, "Mappa dei dispositivi della scuola, interfaccia ad albero (famiglia e scuola fatte), dashboard dei server (sola lettura fatta, azioni da fare)."],
     ["In attesa", C.grigio, "Revisione di Google Play, parere del DPO sulle DPIA, revisione esterna della cifratura, prove con scuole reali."],
   ], { numeri: false });
   p.chiusura("Prova la demo", DEMO);

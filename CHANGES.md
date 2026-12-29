@@ -1,5 +1,9 @@
 # Modifiche / Changes
 
+## Non rilasciato / Unreleased
+
+- La console diventa la «Dashboard dei server» in testi e immagini. / *The console becomes the “Server dashboard”.*
+
 ## v1.0.10
 
 - Reparto IT: slide «Console: ripristinare da un backup». / *IT deck: restore from a backup.*
