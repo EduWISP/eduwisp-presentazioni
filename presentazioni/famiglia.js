@@ -1,0 +1,32 @@
+// Per le famiglie.
+const { C, VERSIONI, RT, RP, DEMO } = require("../comune");
+module.exports = { file: "EduWISP-famiglie", titolo: "EduWISP per le famiglie", crea(p) {
+  p.copertina("EduWISP per le famiglie", "Il tablet della scuola e il controllo familiare\n" + VERSIONI);
+  let s = p.pagina("Il genitore e la scuola");
+  p.web(s, "web-famiglia", 0.55, 1.5, 6.3, "Portale web · solo i propri figli");
+  ["gen-s1", "gen-s2", "gen-s4"].forEach((im, i) => p.telefono(s, im, 7.25 + i * 1.9, 1.5, 3.3, RP, ["I miei figli", "Tablet e app", "Parere su una richiesta"][i]));
+  p.nota(s, "Il genitore vede il tablet della scuola affidato al figlio e dà il suo parere sulle app che il figlio chiede.", 6.25);
+  s = p.pagina("Alla consegna del tablet");
+  p.punti(s, [
+    "Si firma il modulo di consegna: regole d'uso e informativa (non è un consenso, è una presa visione)",
+    "Dentro la scuola il dirigente può vedere dove si trova il tablet; fuori dalla scuola no",
+    "Segnalazioni e SOS del figlio arrivano sempre anche ai genitori; per approfondire si va dal dirigente",
+    "La scuola non vede messaggi, foto, siti visitati né la posizione fuori dall'istituto",
+  ], 0.55, 1.5, 12.2, 4.8, 18);
+  p.nota(s, "Modulo scaricabile in ODT, DOCX e PDF: eduwisp.org/docs → Modulistica");
+  s = p.pagina("Controllo familiare: a colpo d'occhio");
+  p.fila(s, ["gen-figli", "gen-figlio", "gen-pausa"], RT, 4.6, 1.4, ["Tutti i figli", "Richieste, avvisi e posizione attuale", "Pausa immediata e tempo di oggi"]);
+  s = p.pagina("Regole, filtro dei siti e famiglia");
+  p.fila(s, ["gen-app", "gen-filtro", "gen-regole", "gen-famiglia"], RT, 4.6, 1.4, ["App e chiamate", "Filtro per età e pubblicità", "Regole e dispositivi", "Chi ha visto la posizione"]);
+  s = p.pagina("Pannello web del genitore");
+  p.web(s, "pan-riepilogo", 0.55, 1.45, 5.95, "Riepilogo, pausa immediata, avvisi", 800 / 1280);
+  p.web(s, "pan-richieste", 6.85, 1.45, 5.95, "Richieste di tempo: concedi o rifiuta", 800 / 1280);
+  p.nota(s, "Verifica in due passaggi obbligatoria. Le regole principali si cambiano anche dal web. Ogni lettura della posizione resta registrata.", 6.0);
+  s = p.pagina("Quando il figlio chiede aiuto");
+  p.schede(s, [
+    ["Pericolo", C.arancio, "Chiama il 112 e avvisa i genitori, con la posizione solo se il figlio la sceglie."],
+    ["SOS a scuola", C.blu, "La notifica d'allarme arriva subito con la zona dell'edificio, anche ad app chiusa."],
+    ["Parlare con qualcuno", C.verde, "Numeri di aiuto (19696, 114) senza avvisare nessuno: chi chiede aiuto non deve avere paura."],
+  ]);
+  p.chiusura("Prova la demo", DEMO);
+} };

@@ -1,0 +1,9 @@
+{
+  "name": "eduwisp-presentazioni",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Presentazioni di EduWISP generate da codice",
+  "license": "CC-BY-SA-4.0",
+  "scripts": { "build": "node crea.js" },
+  "dependencies": { "pptxgenjs": "4.0.1" }
+}
