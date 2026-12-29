@@ -1,5 +1,9 @@
 # Modifiche / Changes
 
+## v1.0.2
+
+- Piattaforma 1.0.16: ogni azione del personale firmata dal telefono. / *Platform 1.0.16: phone-signed actions.*
+
 ## v1.0.1
 
 - Piattaforma 1.0.15: registro degli accessi a catena. / *Platform 1.0.15: hash-chained audit log.*

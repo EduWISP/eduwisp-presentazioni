@@ -36,8 +36,8 @@ module.exports = { file: "EduWISP-progetto", titolo: "EduWISP: il progetto", cre
   p.nota(s, "Prezzi indicativi di dicembre 2026, da verificare con i fornitori. Esclusi installazione, cablaggio ed elettricità.", 6.05);
   s = p.pagina("A che punto siamo");
   p.schede(s, [
-    ["Fatto", C.verde, "Piattaforma, ISO di installazione, app Android, controllo familiare, segnalazioni, SOS, notifiche immediate, estrazione per le autorità."],
-    ["In corso", C.oro, "Firma di ogni azione, mappa dei dispositivi della scuola, nuova interfaccia ad albero, console dei server."],
+    ["Fatto", C.verde, "Piattaforma, ISO di installazione, app Android, controllo familiare, segnalazioni, SOS, notifiche immediate, estrazione per le autorità, firma di ogni azione."],
+    ["In corso", C.oro, "Mappa dei dispositivi della scuola, nuova interfaccia ad albero, console dei server."],
     ["In attesa", C.grigio, "Revisione di Google Play, parere del DPO sulle DPIA, revisione esterna della cifratura, prove con scuole reali."],
   ], { numeri: false });
   p.chiusura("Prova la demo", DEMO);
