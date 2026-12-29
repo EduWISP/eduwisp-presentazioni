@@ -138,7 +138,7 @@ function nuova(titolo) {
 }
 
 // Dati che compaiono in più presentazioni: si cambiano qui una volta sola.
-const VERSIONI = "Piattaforma 1.0.19 · ISO 1.2.8 · app del figlio 1.3.0 · app Genitore 1.2.0 · 29 dicembre 2026";
+const VERSIONI = "Piattaforma 1.0.21 · ISO 1.2.8 · app del figlio 1.3.0 · app Genitore 1.2.0 · 29 dicembre 2026";
 const RT = 0.45; // schermate dell'emulatore 1080x2400
 const RP = 0.5; // schermate di Google Play 1080x2160
 const COSTI = [

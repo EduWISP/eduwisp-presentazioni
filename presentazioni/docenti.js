@@ -13,6 +13,14 @@ module.exports = { file: "EduWISP-docenti", titolo: "EduWISP per docenti e dirig
   p.web(s, "albero-istituto", 0.55, 1.45, 5.95, "Istituto: plessi e classi a sinistra, riepilogo al centro", 800 / 1280);
   p.web(s, "albero-classe", 6.85, 1.45, 5.95, "Classe: studenti, dispositivi e app in schede", 800 / 1280);
   p.nota(s, "Indirizzo /scuola/, accanto al portale classico. Il docente vede solo le sue classi; in basso le ultime attività registrate.", 6.0);
+  s = p.pagina("Plessi: planimetrie e SOS");
+  p.web(s, "albero-planimetria", 0.55, 1.45, 7.2, "Planimetria del plesso con il nome delle zone", 800 / 1280);
+  p.punti(s, [
+    "Planimetrie: per ogni plesso le piante, le zone con il loro nome e i beacon",
+    "Richieste di app: tutte quelle dell'istituto, le richieste in attesa in cima",
+    "SOS: anche quelli archiviati, con esito, chi li ha chiusi e controllo della firma",
+    "Aprire l'elenco degli SOS resta registrato",
+  ], 8.1, 1.45, 4.7, 4.5);
   s = p.pagina("App Scuola");
   p.fila(s, ["scuola-1", "scuola-2", "scuola-3", "scuola-4", "scuola-5"], RP, 4.4, 1.45, ["Istituto", "Richieste di app", "Coordinamento", "Una richiesta", "Una classe"]);
   s = p.pagina("Segnalazioni ricevute");

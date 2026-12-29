@@ -1,5 +1,9 @@
 # Modifiche / Changes
 
+## v1.0.5
+
+- Piattaforma 1.0.21; docenti: slide su planimetrie, richieste di app e SOS nella scuola ad albero. / *Teachers: floor plans, app requests and SOS in the tree.*
+
 ## v1.0.4
 
 - Piattaforma 1.0.19; docenti: slide sulla nuova interfaccia ad albero della scuola. / *Teachers: school tree interface slide.*
