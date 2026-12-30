@@ -1,5 +1,9 @@
 # Modifiche / Changes
 
+## 1.0.16
+
+- Piattaforma 1.0.30: anche la dashboard dei server in inglese. *Platform 1.0.30: dashboard in English.*
+
 ## 1.0.15
 
 - Piattaforma 1.0.29: le pagine si leggono in italiano e in inglese (ADR-0049). *Platform 1.0.29: pages in Italian and English.*
