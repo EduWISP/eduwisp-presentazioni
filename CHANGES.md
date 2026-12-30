@@ -1,5 +1,9 @@
 # Modifiche / Changes
 
+## 1.0.15
+
+- Piattaforma 1.0.29: le pagine si leggono in italiano e in inglese (ADR-0049). *Platform 1.0.29: pages in Italian and English.*
+
 ## 1.0.14
 
 - Piattaforma 1.0.28: comuni ISTAT e ANPR già caricati su ogni server. *Platform 1.0.28: official municipality lists preloaded.*
