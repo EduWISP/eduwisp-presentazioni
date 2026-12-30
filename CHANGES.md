@@ -1,5 +1,9 @@
 # Modifiche / Changes
 
+## 1.0.17
+
+- Piattaforma 1.0.31: anche l'amministrazione della scuola in inglese. *Platform 1.0.31: school administration in English.*
+
 ## 1.0.16
 
 - Piattaforma 1.0.30: anche la dashboard dei server in inglese. *Platform 1.0.30: dashboard in English.*
