@@ -1,5 +1,9 @@
 # Modifiche / Changes
 
+## 1.0.19
+
+- Pannello di gestione dei server in italiano e inglese, dalla prossima ISO. *Management panel in Italian and English.*
+
 ## 1.0.18
 
 - Installatore della ISO in italiano e inglese, dalla prossima ISO. *ISO installer in Italian and English, from the next ISO.*
