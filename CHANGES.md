@@ -1,5 +1,9 @@
 # Modifiche / Changes
 
+## v1.0.13 (30 dicembre 2026)
+
+- Famiglie: slide sulla registrazione (dati anagrafici, codice fiscale, lingua). Reparto IT: comuni importati da CSV. Piattaforma 1.0.27. *Families: sign-up slide. IT: municipality import.*
+
 ## v1.0.12 — 2026-12-29
 
 - Schermate nuove della dashboard dei server. / *New server dashboard screenshots.*

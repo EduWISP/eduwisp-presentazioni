@@ -20,7 +20,7 @@ module.exports = { file: "EduWISP-reparto-IT", titolo: "EduWISP per il reparto I
   ], 0.55, 1.5, 12.2, 4.8, 17);
   s = p.pagina("Amministrazione della piattaforma");
   p.web(s, "web-amministrazione", 0.6, 1.45, 8.0, "Portale web · tutti gli istituti");
-  p.punti(s, ["Istituti, classi, studenti e dispositivi", "Registro delle operazioni, a catena", "«Vedi come»: in sola lettura e registrato", "Verifica in due passaggi obbligatoria"], 9.0, 1.5, 3.8, 4.8);
+  p.punti(s, ["Istituti, classi, studenti e dispositivi", "Registro delle operazioni, a catena", "«Vedi come»: in sola lettura e registrato", "Verifica in due passaggi obbligatoria", "Comuni e Stati esteri importati da CSV"], 9.0, 1.5, 3.8, 4.8);
   s = p.pagina("Dashboard dei server");
   p.web(s, "dashboard-tutti", 0.55, 1.45, 5.95, "Tutti i server: cosa c'è da guardare", 760 / 1280);
   p.web(s, "dashboard-server", 6.85, 1.45, 5.95, "Un server: Lynis, aggiornamenti, dischi, backup", 760 / 1280);
