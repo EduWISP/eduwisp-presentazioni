@@ -1,5 +1,9 @@
 # Modifiche / Changes
 
+## 1.0.14
+
+- Piattaforma 1.0.28: comuni ISTAT e ANPR già caricati su ogni server. *Platform 1.0.28: official municipality lists preloaded.*
+
 ## v1.0.13 (30 dicembre 2026)
 
 - Famiglie: slide sulla registrazione (dati anagrafici, codice fiscale, lingua). Reparto IT: comuni importati da CSV. Piattaforma 1.0.27. *Families: sign-up slide. IT: municipality import.*
