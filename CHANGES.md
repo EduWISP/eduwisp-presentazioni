@@ -1,5 +1,9 @@
 # Modifiche / Changes
 
+## 1.0.18
+
+- Installatore della ISO in italiano e inglese, dalla prossima ISO. *ISO installer in Italian and English, from the next ISO.*
+
 ## 1.0.17
 
 - Piattaforma 1.0.31: anche l'amministrazione della scuola in inglese. *Platform 1.0.31: school administration in English.*
