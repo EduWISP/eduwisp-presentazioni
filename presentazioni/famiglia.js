@@ -22,6 +22,16 @@ module.exports = { file: "EduWISP-famiglie", titolo: "EduWISP per le famiglie", 
   p.fila(s, ["gen-figli", "gen-figlio", "gen-pausa"], RT, 4.6, 1.4, ["Tutti i figli", "Richieste, avvisi e posizione attuale", "Pausa immediata e tempo di oggi"]);
   s = p.pagina("Regole, filtro dei siti e famiglia");
   p.fila(s, ["gen-app", "gen-filtro", "gen-regole", "gen-famiglia"], RT, 4.6, 1.4, ["App e chiamate", "Filtro per età e pubblicità", "Regole e dispositivi", "Chi ha visto la posizione"]);
+  s = p.pagina("Registrarsi al controllo familiare");
+  p.web(s, "fam-registrati", 0.55, 1.45, 6.3, "Pagina Registrati · demo-family.eduwisp.org", 800 / 1280);
+  p.punti(s, [
+    "Dalla pagina Registrati del server della famiglia, da soli",
+    "Nome e cognome, nome utente (va bene anche l'email), data e luogo di nascita",
+    "Codice fiscale controllato subito e salvato cifrato; solo maggiorenni",
+    "Si conferma l'email, poi un amministratore approva",
+    "Lingua a scelta in alto a destra: italiano o inglese",
+  ], 7.2, 1.5, 5.6, 4.6, 15);
+  p.nota(s, "Il luogo di nascita si confronta con l'elenco dei comuni; i dati anagrafici li vede solo l'amministratore, nella singola richiesta.");
   s = p.pagina("Pannello web del genitore");
   p.web(s, "pan-riepilogo", 0.55, 1.45, 5.95, "Riepilogo, pausa immediata, avvisi", 800 / 1280);
   p.web(s, "pan-richieste", 6.85, 1.45, 5.95, "Richieste di tempo: concedi o rifiuta", 800 / 1280);
