@@ -28,7 +28,7 @@ module.exports = { file: "EduWISP-reparto-IT", titolo: "EduWISP per il reparto I
   s = p.pagina("Dashboard: azioni con conferma");
   p.web(s, "dashboard-azioni", 0.55, 1.45, 5.95, "Scheda Azioni: esito, ora e autore", 760 / 1280);
   p.web(s, "dashboard-conferma", 6.85, 1.45, 5.95, "Ogni azione chiede conferma", 760 / 1280);
-  p.nota(s, "Aggiorna i pacchetti, backup adesso, ricarica il certificato. Una chiave per ogni azione, legata sul server a quella sola: nessuna cancella dati, il backup si può solo aggiornare.", 5.6);
+  p.nota(s, "Aggiorna i pacchetti, backup adesso, ricarica il certificato, riavvia (nome e codice). Scheda Registri: avvisi delle ultime 24 ore, non salvati. Una chiave per azione, nessuna cancella dati.", 5.6);
   s = p.pagina("Dashboard: ripristinare da un backup");
   p.web(s, "dashboard-ripristina", 0.55, 1.45, 5.95, "Il backup si sceglie dall'elenco del server", 760 / 1280);
   p.web(s, "dashboard-ripristino-fatto", 6.85, 1.45, 5.95, "Esito nella scheda Azioni", 760 / 1280);

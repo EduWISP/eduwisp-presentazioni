@@ -1,5 +1,9 @@
 # Modifiche / Changes
 
+## 1.0.20
+
+- Reparto IT: la dashboard riavvia i server e ne legge i registri (piattaforma 1.0.32). *IT: dashboard reboot and logs.*
+
 ## 1.0.19
 
 - Pannello di gestione dei server in italiano e inglese, dalla prossima ISO. *Management panel in Italian and English.*
